@@ -1,0 +1,4 @@
+Bayonet Lock Connector OpenSCAD library V2 by xavierasx on Thingiverse: https://www.thingiverse.com/thing:5442422
+
+Summary:
+Update: Please look at the newer version: https://www.thingiverse.com/thing:6536797This is a second version of my Bayonet Lock Connector OpenSCAD library, https://www.thingiverse.com/thing:3471896.It is still a work in progress, But I wanted to share it with some people, that may end up helping me with this.The main change is that it's a module now and I tried to solve some of the problems of the original design.I didn't have the opportunity to print it, yet.Please let me know what I can do to make it even better.
